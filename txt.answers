@@ -1,0 +1,46 @@
+Q1
+SELECT  * from products
+
+Q2
+select name ,price from products where "electronics"
+
+Q3
+select * from products where price > 100
+Q4
+select * from products where in_stock  =0
+
+Q5
+ select id from products where id = 3
+ Q6
+ INSERT INTO Furniture (name, category, price, in_stock)
+ values ('lamp' 'Furniture' '120' '1')
+ Q7
+ update product 
+ set arade = price +500
+ where name = 'Chair'
+ 
+ Q8
+  update product 
+ set arade = in_stock =1
+ where name = 'Desk'
+ 
+ Q9
+ delete from product where name = 'pen'
+ 
+ Q10
+
+Mouse
+Notebook
+Pen
+
+שלב ב 
+1. git add הכנת שינויים לשמירה 
+git commit שומר את הגרסה במחשב
+
+2.  git נמצא במחשב בשביל ההיסטוריה כגון commit 
+github זה המקום ששם מאוחסן הקוד בענן 
+אם לא עשו push אז הדברים נשארים רק במחשב זה לא יגיע לענן 
+4.
+היה מוחק את כל הטבלה ו where מסנן בדיוק איפה 
+
+5. Key Primary זה כמו הזהות של אותו המקום ובשאלה 
